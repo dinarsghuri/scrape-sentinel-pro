@@ -1,0 +1,21 @@
+urls_file: data/sample_urls.txt
+concurrency: 4
+cache_dir: .cache
+output: out/results.jsonl
+
+fetch:
+  user_agent: "ScrapeSentinel/1.0 (+https://example.com)"
+  timeout: 20
+  retries: 2
+  backoff: 0.6
+  delay: 0.4
+  verify_ssl: true
+  headers:
+    Accept-Language: "en-US,en;q=0.9"
+
+selectors:
+  - name: title
+    selector: "title"
+  - name: description
+    selector: "meta[name='description']"
+    attr: "content"
