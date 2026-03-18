@@ -72,3 +72,8 @@ This project is designed to be production-ready and easy to extend:
 - Add proxies or rotating user agents
 - Expand extraction rules
 - Plug in database or cloud storage
+
+## Privacy Notes
+- No real credentials or private data are included.
+- Local outputs and environment files are ignored via `.gitignore`.
+- Sample data uses public endpoints only.

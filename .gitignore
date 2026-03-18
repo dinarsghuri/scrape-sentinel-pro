@@ -4,4 +4,14 @@ __pycache__/
 .cache/
 out/
 .env
+.env.*
+.cache/
+.vscode/
+.idea/
+*.db
+*.sqlite
+*.pem
+*.key
+secrets.*
+credentials.*
 .DS_Store
