@@ -55,7 +55,7 @@ Screenshot from `samples/sample_results.jsonl`:
 Full sample file:
 ```json
 {"url": "https://httpbin.org/html", "status": 200, "error": null, "title": "Herman Melville - Moby-Dick", "description": null}
-{"url": "https://example.com", "status": null, "error": "HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(...))"}
+{"url": "https://httpbin.org/encoding/utf8", "status": 200, "error": null, "title": "Unicode Demo", "description": null}
 ```
 
 ## Project Structure
